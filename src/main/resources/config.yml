@@ -1,0 +1,7 @@
+# 日本時間0時に、全員共通の3件を更新します。
+# 変更は再起動で反映。進行中の目標にも適用されます。
+quests:
+  wheat: {target: 16, xp: 30}
+  fish: {target: 3, xp: 30}
+  monsters: {target: 8, xp: 30}
+  sheep: {target: 3, xp: 20}

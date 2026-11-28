@@ -1,0 +1,12 @@
+name: Quest
+prefix: クエスト
+main: jp.nekofuwa.quest.QuestPlugin
+version: 1.0.0
+author: Kuroneko5159
+description: 猫ふわサーバーのデイリークエスト
+api-version: '1.21'
+softdepend: [floodgate]
+commands:
+  quest:
+    description: 今日のクエストと報酬を確認
+    usage: /quest
